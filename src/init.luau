@@ -69,6 +69,7 @@ local Fusion: Fusion = table.freeze({
 	AttributeOut = require(script.Instances.AttributeOut),
 	Child = require(script.Instances.Child),
 	Children = require(script.Instances.Children),
+	Clone = require(script.Instances.CloneInstance),
 	Hydrate = require(script.Instances.Hydrate),
 	New = require(script.Instances.New),
 	OnChange = require(script.Instances.OnChange),

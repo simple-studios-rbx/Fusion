@@ -11,6 +11,7 @@ return {
 	attributeSetError = "Error setting attribute:\nERROR_MESSAGE",
 	callbackError = "Error in callback:\nERROR_MESSAGE",
 	cannotAssignProperty = "The class type '%s' has no assignable property '%s'.",
+	cannotCloneInstance = "Can't clone instance '%s' of class '%s'.",
 	cannotConnectChange = "The %s class doesn't have a property called '%s'.",
 	cannotConnectEvent = "The %s class doesn't have an event called '%s'.",
 	cannotCreateClass = "Can't create a new instance of class '%s'.",

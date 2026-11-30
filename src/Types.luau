@@ -208,6 +208,11 @@ export type HydrateConstructor = (
 	target: Instance
 ) -> (propertyTable: PropertyTable) -> Instance
 
+export type CloneConstructor = <T>(
+	scope: Scope<unknown>,
+	target: T & Instance
+) -> T
+
 -- Is there a sane way to write out this type?
 -- ... I sure hope so.
 
@@ -275,6 +280,7 @@ export type Fusion = {
 
 	New: NewConstructor,
 	Hydrate: HydrateConstructor,
+	Clone: CloneConstructor,
 
 	Child: ({Child}) -> Child,
 	Children: SpecialKey,
