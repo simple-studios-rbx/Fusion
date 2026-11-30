@@ -203,10 +203,10 @@ export type NewConstructor = (
 	className: string
 ) -> (propertyTable: PropertyTable) -> Instance
 
-export type HydrateConstructor = (
+export type HydrateConstructor = <T>(
 	scope: Scope<unknown>,
-	target: Instance
-) -> (propertyTable: PropertyTable) -> Instance
+	target: T & Instance
+) -> (propertyTable: PropertyTable) -> T
 
 export type CloneConstructor = <T>(
 	scope: Scope<unknown>,
