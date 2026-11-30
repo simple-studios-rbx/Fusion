@@ -55,6 +55,15 @@ function checkLifetime.formatters.boundTag(
 	return `The {boundName} (bound to the {tag} CollectionService tag)`, `the {selfName} instance`
 end
 
+function checkLifetime.formatters.boundPivot(
+	instance: Instance,
+	bound: unknown
+): (string, string)
+	local selfName = instance.Name
+	local boundName = nameOf(bound, "value")
+	return `The {boundName} (bound to the [Pivot] special key)`, `the {selfName} instance`
+end
+
 function checkLifetime.formatters.propertyOutputsTo(
 	instance: Instance,
 	bound: unknown,

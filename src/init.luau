@@ -75,6 +75,7 @@ local Fusion: Fusion = table.freeze({
 	OnChange = require(script.Instances.OnChange),
 	OnEvent = require(script.Instances.OnEvent),
 	Out = require(script.Instances.Out),
+	Pivot = require(script.Instances.Pivot),
 	Tag = require(script.Instances.Tag),
 
 	-- Animation
